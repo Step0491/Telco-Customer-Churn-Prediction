@@ -9,17 +9,17 @@ stages:
       size: 1337
     - path: telco_churn/dataset.py
       hash: md5
-      md5: d479e3f241c31f0ba7cf2093a51b56e1
-      size: 2719
+      md5: 75ab5b804d8c89fcdf8f70173450fd90
+      size: 2978
     outs:
     - path: data/processed/test.csv
       hash: md5
-      md5: 8209be929d2bba2262da22d938752726
-      size: 178939
+      md5: 38032a716b34a38bf84a24bde9a4209d
+      size: 176685
     - path: data/processed/train.csv
       hash: md5
-      md5: 0be7c49cb58e49d4f38d332953989ecd
-      size: 713870
+      md5: e50afdab376b2207af48ef74cb7d2459
+      size: 709590
     - path: data/raw/telco_churn.csv
       hash: md5
       md5: 3b0bfab28a8101b4e4fdd08025a5c235
@@ -29,30 +29,30 @@ stages:
     deps:
     - path: data/processed/test.csv
       hash: md5
-      md5: 8209be929d2bba2262da22d938752726
-      size: 178939
+      md5: 38032a716b34a38bf84a24bde9a4209d
+      size: 176685
     - path: data/processed/train.csv
       hash: md5
-      md5: 0be7c49cb58e49d4f38d332953989ecd
-      size: 713870
+      md5: e50afdab376b2207af48ef74cb7d2459
+      size: 709590
     - path: telco_churn/features.py
       hash: md5
-      md5: df58a10ac42bf6324e1d251d6ad66d37
-      size: 1073
+      md5: ef3ffb7cfe774ea3b44e792131a5f71c
+      size: 1106
     - path: telco_churn/modeling/train.py
       hash: md5
-      md5: ebdad0a76f3114b986821ddccc1e4d94
-      size: 6359
+      md5: 040432594d4d55eac727fe198a48f5cf
+      size: 6555
     - path: telco_churn/plots.py
       hash: md5
-      md5: cb0a7bcae5fb1b21a931cca319b1f5d3
-      size: 727
+      md5: 52bf002544db40b30671d331f7811590
+      size: 747
     outs:
     - path: models/model.joblib
       hash: md5
-      md5: dc51f0356768a2148efc0e8ca90a2683
-      size: 8490
+      md5: 7cc3abe186bf78ff445fdb9766bfeeea
+      size: 213261
     - path: reports/metrics.json
       hash: md5
-      md5: 5ee60ecf5ff6d79838fbdb7cda8ed72a
-      size: 327
+      md5: ddbee134ef72577ada2eaff21d37dbed
+      size: 326

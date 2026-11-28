@@ -49,7 +49,9 @@ def clean_dataset(df: pd.DataFrame) -> pd.DataFrame:
     cols = [col for col in FEATURE_COLUMNS if col in cleaned.columns]
     if TARGET_COL in cleaned.columns:
         cols.append(TARGET_COL)
-    return cleaned[cols]
+    cleaned = cleaned[cols]
+    feature_cols_present = [col for col in FEATURE_COLUMNS if col in cleaned.columns]
+    return cleaned.drop_duplicates(subset=feature_cols_present).reset_index(drop=True)
 
 
 def prepare_data(
