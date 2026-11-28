@@ -1,0 +1,24 @@
+stages:
+  prepare:
+    cmd: uv run python -m telco_churn.dataset
+    deps:
+      - telco_churn/dataset.py
+      - telco_churn/config.py
+    outs:
+      - data/raw/telco_churn.csv
+      - data/processed/train.csv
+      - data/processed/test.csv
+
+  train:
+    cmd: uv run python -m telco_churn.modeling.train
+    deps:
+      - telco_churn/modeling/train.py
+      - telco_churn/features.py
+      - telco_churn/plots.py
+      - data/processed/train.csv
+      - data/processed/test.csv
+    outs:
+      - models/model.joblib
+    metrics:
+      - reports/metrics.json:
+          cache: false
