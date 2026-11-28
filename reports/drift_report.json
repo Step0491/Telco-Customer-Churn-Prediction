@@ -1,0 +1,122 @@
+{
+  "overall_drift": false,
+  "drifted_count": 0,
+  "drifted_features": [],
+  "p_val_threshold": 0.05,
+  "features": {
+    "SeniorCitizen": {
+      "test": "ks_2samp",
+      "statistic": 0.0074,
+      "p_value": 1.0,
+      "drift_detected": false
+    },
+    "tenure": {
+      "test": "ks_2samp",
+      "statistic": 0.0304,
+      "p_value": 0.245227,
+      "drift_detected": false
+    },
+    "MonthlyCharges": {
+      "test": "ks_2samp",
+      "statistic": 0.0181,
+      "p_value": 0.848437,
+      "drift_detected": false
+    },
+    "TotalCharges": {
+      "test": "ks_2samp",
+      "statistic": 0.0293,
+      "p_value": 0.282893,
+      "drift_detected": false
+    },
+    "gender": {
+      "test": "chi2_contingency",
+      "statistic": 0.6698,
+      "p_value": 0.413132,
+      "drift_detected": false
+    },
+    "Partner": {
+      "test": "chi2_contingency",
+      "statistic": 0.0,
+      "p_value": 0.995502,
+      "drift_detected": false
+    },
+    "Dependents": {
+      "test": "chi2_contingency",
+      "statistic": 0.1227,
+      "p_value": 0.72617,
+      "drift_detected": false
+    },
+    "PhoneService": {
+      "test": "chi2_contingency",
+      "statistic": 0.0114,
+      "p_value": 0.914867,
+      "drift_detected": false
+    },
+    "MultipleLines": {
+      "test": "chi2_contingency",
+      "statistic": 0.0772,
+      "p_value": 0.962135,
+      "drift_detected": false
+    },
+    "InternetService": {
+      "test": "chi2_contingency",
+      "statistic": 1.1818,
+      "p_value": 0.553839,
+      "drift_detected": false
+    },
+    "OnlineSecurity": {
+      "test": "chi2_contingency",
+      "statistic": 0.3146,
+      "p_value": 0.854456,
+      "drift_detected": false
+    },
+    "OnlineBackup": {
+      "test": "chi2_contingency",
+      "statistic": 2.148,
+      "p_value": 0.341633,
+      "drift_detected": false
+    },
+    "DeviceProtection": {
+      "test": "chi2_contingency",
+      "statistic": 0.1476,
+      "p_value": 0.92884,
+      "drift_detected": false
+    },
+    "TechSupport": {
+      "test": "chi2_contingency",
+      "statistic": 2.1289,
+      "p_value": 0.344918,
+      "drift_detected": false
+    },
+    "StreamingTV": {
+      "test": "chi2_contingency",
+      "statistic": 4.4413,
+      "p_value": 0.10854,
+      "drift_detected": false
+    },
+    "StreamingMovies": {
+      "test": "chi2_contingency",
+      "statistic": 0.5814,
+      "p_value": 0.747741,
+      "drift_detected": false
+    },
+    "Contract": {
+      "test": "chi2_contingency",
+      "statistic": 0.9086,
+      "p_value": 0.634879,
+      "drift_detected": false
+    },
+    "PaperlessBilling": {
+      "test": "chi2_contingency",
+      "statistic": 0.8475,
+      "p_value": 0.357249,
+      "drift_detected": false
+    },
+    "PaymentMethod": {
+      "test": "chi2_contingency",
+      "statistic": 1.7943,
+      "p_value": 0.616183,
+      "drift_detected": false
+    }
+  }
+}
