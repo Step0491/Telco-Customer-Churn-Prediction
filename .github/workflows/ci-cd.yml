@@ -43,14 +43,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v3
-
       - name: Build inference API image
-        uses: docker/build-action@v6
-        with:
-          context: .
-          push: false
-          tags: telco-churn-api:latest
-          cache-from: type=gha
-          cache-to: type=gha,mode=max
+        run: docker build -t telco-churn-api:latest .
