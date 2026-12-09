@@ -43,7 +43,7 @@ def clean_dataset(df: pd.DataFrame) -> pd.DataFrame:
     cleaned["tenure"] = cleaned["tenure"].astype(int)
     cleaned["MonthlyCharges"] = cleaned["MonthlyCharges"].astype(float)
 
-    if TARGET_COL in cleaned.columns and cleaned[TARGET_COL].dtype == object:
+    if TARGET_COL in cleaned.columns and not pd.api.types.is_numeric_dtype(cleaned[TARGET_COL]):
         cleaned[TARGET_COL] = cleaned[TARGET_COL].map({"Yes": 1, "No": 0}).astype(int)
 
     cols = [col for col in FEATURE_COLUMNS if col in cleaned.columns]
