@@ -26,6 +26,9 @@ jobs:
       - name: Run Ruff linter
         run: uv run ruff check .
 
+      - name: Run reproducible DVC pipeline
+        run: uv run dvc repro
+
       - name: Run Pytest suite
         run: uv run pytest -v
 
