@@ -26,8 +26,10 @@ jobs:
       - name: Run Ruff linter
         run: uv run ruff check .
 
-      - name: Run reproducible DVC pipeline
-        run: uv run dvc repro
+      - name: Prepare data and train model
+        run: |
+          uv run python -m telco_churn.dataset
+          uv run python -m telco_churn.modeling.train
 
       - name: Run Pytest suite
         run: uv run pytest -v
