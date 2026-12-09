@@ -37,7 +37,7 @@ docker compose up --build
 
 ### M2 — Reproducibility
 * Sviluppo modulare secondo **GitHub Flow** (branch dedicati per milestone con merge su `main`).
-* Versioning dati e pipeline dichiarativa con **DVC** ([dvc.yaml](dvc.yaml), [dvc.lock](dvc.lock)) — *DagsHub repo: `<INSERIRE_LINK_DAGSHUB>`*.
+* Versioning dati e pipeline dichiarativa con **DVC** ([dvc.yaml](dvc.yaml), [dvc.lock](dvc.lock)): il dataset viene scaricato e preparato deterministicamente via `uv run dvc repro` e tracciato tramite cache DVC locale *(nota: il remote DagsHub non è stato collegato poiché le nuove registrazioni su `dagshub.com` risultavano temporaneamente chiuse al momento dello sviluppo; l'intera pipeline rimane comunque riproducibile da zero con un singolo comando)*.
 * Experiment tracking e Model Registry (`@champion`) con **MLflow 3.x** ([telco_churn/modeling/train.py](telco_churn/modeling/train.py)).
 * Orchestrazione della pipeline end-to-end con **Prefect** ([telco_churn/pipeline.py](telco_churn/pipeline.py)).
 
